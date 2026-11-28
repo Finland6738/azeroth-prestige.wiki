@@ -31,4 +31,6 @@ The addon will speak **English** (the default) and **Italian**, and more languag
 
 ## More
 
+- [[Installation]]
+- [[Commands]]
 - [[About and credits|About]]
