@@ -4,6 +4,7 @@
 
 **Start here**
 - [[Installation|Installation]]
+- [[Getting Started|Getting-Started]]
 - [[Commands|Commands]]
 - [[Categories|Categories]]
 
@@ -14,6 +15,7 @@
 
 **Italiano**
 - [[Installazione|Installation-it]]
+- [[Primi passi|Getting-Started-it]]
 - [[Comandi|Commands-it]]
 - [[Categorie|Categories-it]]
 - [[Informazioni e crediti|About-it]]
