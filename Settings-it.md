@@ -4,7 +4,9 @@
 
 *English: [[Settings|Settings]]*
 
-![Logo di Azeroth Prestige](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-prestige/images/logo-source.png)
+![Impostazioni, pagina Generali: la card Aspetto e l'inizio della card Celebrazioni](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-prestige/images/ap-settings-it.webp)
+
+*Anteprima di design disegnata dai testi e dai media dell'addon, non uno screenshot del gioco; i dati sono inventati.*
 
 > **Stato: non pubblicata e spenta.** Le impostazioni fanno parte della finestra in costruzione (traguardo M3): non le vedrai nella `v0.1.0` né nella versione di sviluppo attuale. Nulla è stato provato nel gioco vero.
 

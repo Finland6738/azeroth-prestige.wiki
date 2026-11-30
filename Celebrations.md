@@ -4,7 +4,11 @@
 
 *Italiano: [[Celebrazioni|Celebrations-it]]*
 
-![Azeroth Prestige logo](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-prestige/images/logo-source.png)
+![The panel of a new material: the new emblem, the ribbon Gold IV and the points](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-prestige/images/ap-celebration-panel-en.webp)
+
+![The apex cinematic: rays, wings and a crown around the emblem, the ribbon Challenger and the Hall of Prestige](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-prestige/images/ap-celebration-cinematic-en.webp)
+
+*Design preview drawn from the addon's texts and media, not a game screenshot; the data is invented.*
 
 > **Status: not released and switched off.** The celebrations are being built (milestone M3): you will not see them in `v0.1.0` or in the current development version. Nothing has been tried in the real game yet, not even the sounds, the keyboard or the full-screen scene.
 
