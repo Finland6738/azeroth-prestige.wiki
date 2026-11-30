@@ -9,6 +9,7 @@
 - [[Categories|Categories]]
 - [[Interface Tour|Interface-Tour]]
 - [[Profile|Profile]]
+- [[History|History]]
 
 **Reference**
 - [[About and credits|About]]
@@ -22,4 +23,5 @@
 - [[Categorie|Categories-it]]
 - [[Giro dell'interfaccia|Interface-Tour-it]]
 - [[Profilo|Profile-it]]
+- [[Cronologia|History-it]]
 - [[Informazioni e crediti|About-it]]
