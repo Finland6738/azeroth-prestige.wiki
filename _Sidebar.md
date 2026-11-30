@@ -11,6 +11,7 @@
 - [[Profile|Profile]]
 - [[History|History]]
 - [[Settings|Settings]]
+- [[Celebrations|Celebrations]]
 
 **Reference**
 - [[About and credits|About]]
@@ -26,4 +27,5 @@
 - [[Profilo|Profile-it]]
 - [[Cronologia|History-it]]
 - [[Impostazioni|Settings-it]]
+- [[Celebrazioni|Celebrations-it]]
 - [[Informazioni e crediti|About-it]]
