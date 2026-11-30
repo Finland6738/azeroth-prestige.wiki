@@ -8,6 +8,7 @@
 - [[Commands|Commands]]
 - [[Categories|Categories]]
 - [[Interface Tour|Interface-Tour]]
+- [[Profile|Profile]]
 
 **Reference**
 - [[About and credits|About]]
@@ -20,4 +21,5 @@
 - [[Comandi|Commands-it]]
 - [[Categorie|Categories-it]]
 - [[Giro dell'interfaccia|Interface-Tour-it]]
+- [[Profilo|Profile-it]]
 - [[Informazioni e crediti|About-it]]
