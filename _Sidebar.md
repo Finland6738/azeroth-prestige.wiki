@@ -10,6 +10,7 @@
 - [[Interface Tour|Interface-Tour]]
 - [[Profile|Profile]]
 - [[History|History]]
+- [[Settings|Settings]]
 
 **Reference**
 - [[About and credits|About]]
@@ -24,4 +25,5 @@
 - [[Giro dell'interfaccia|Interface-Tour-it]]
 - [[Profilo|Profile-it]]
 - [[Cronologia|History-it]]
+- [[Impostazioni|Settings-it]]
 - [[Informazioni e crediti|About-it]]
